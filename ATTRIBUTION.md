@@ -15,18 +15,6 @@ Each file is redistributed under the same license as its original (see links). M
 | `danang/zone7_nui_than_tai.jpg` | flowcomm | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Vietnam_%2849570217231%29.jpg) |
 | `danang/zone8_hoi_an_bridge.jpg` | Steffen Schmitz (more photos) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An%2C_Ch%C3%B9a_C%E1%BA%A7u%2C_2020-01_CN-01.jpg) |
 | `danang/zone9_an_bang_lanterns.jpg` | www.viajar24h.com | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hoi_An_lanterns_at_night.jpg) |
-| `hanoi/zone10_ba_vi.jpg` | Steven C. Price | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ba-Vi5-Vietnam.jpg) |
-| `hanoi/zone1_hoan_kiem.jpg` | Jorge Láscar from Australia | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Lascar_Tortoise_Tower_%28Thap_Rua%29_-_Hoan_Kiem_Lake_%284551007156%29.jpg) |
-| `hanoi/zone1_st_joseph.jpg` | Bonjin/凡人[ラナ] | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hanoi_sjc.jpg) |
-| `hanoi/zone2_temple_literature.jpg` | Jakub Hałun | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Constellation_of_Literature_pavilion%2C_Temple_of_Literature%2C_Hanoi%2C_Vietnam%2C_20240123_0939_3103.jpg) |
-| `hanoi/zone2_thang_long.jpg` | Ahia | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Doan_Gate_of_Thang_Long_Citadel%2C_Hanoi%2C_southwest_aspect_%2827141701170%29.jpg) |
-| `hanoi/zone3_tran_quoc.jpg` | Thang Nguyen | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c%2C_H%C3%A0_N%E1%BB%99i.jpg) |
-| `hanoi/zone4_opera_house.jpg` | xiquinhosilva | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hanoi_Opera_House%2C_24_December_2016.jpg) |
-| `hanoi/zone5_bat_trang.jpg` | Steven C. Price | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bat-Trang-Ceramic-Village1.jpg) |
-| `hanoi/zone6_duong_lam.jpg` | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dinh_mong_phu.jpg) |
-| `hanoi/zone7_trang_an.jpg` | Jakub Hałun | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Trang_An_Landscape_Complex%2C_Ninh_Binh_Province%2C_20240202_1410_5232.jpg) |
-| `hanoi/zone8_halong_bay.jpg` | aschaf | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Halong_Bay_junk.jpg) |
-| `hanoi/zone9_yen_tu.jpg` | Imgcloud | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_%C4%90%E1%BB%93ng%2C_Y%C3%AAn_T%E1%BB%AD_3.jpg) |
 | `hongkong/spots/zone2_kennedy_town.jpg` | Lansai | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:HK_Kennedy_Shing_Sai_Road_Waterfront_evening.jpg) |
 | `hongkong/spots/zone2_observation_wheel.jpg` | Ank Kumar | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hong_Kong_Observation_wheel_(Ank_Kumar)_06.jpg) |
 | `hongkong/spots/zone3_lions_pavilion.jpg` | Ky0n Cheng | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Lions_Pavilion_Victoria_Peak_panorama_2018.jpg) |
